@@ -1,6 +1,6 @@
 # Transportation Pipeline
  
-![Animated data flow from S3 through Bronze, Silver and Gold](pipeline.svg)
+![Animated data flow from S3 through Bronze, Silver and Gold](pipeline (1).svg)
  
 A **Databricks** data engineering project that turns raw **Goodscab** city and trip files into analytics-ready trip data. It uses **PySpark declarative pipelines** (`pyspark.pipelines`), **Auto Loader**, **Delta Lake** and a **medallion architecture** (Bronze → Silver → Gold).
  
